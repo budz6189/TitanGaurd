@@ -1,0 +1,6 @@
+{
+  "name": "Titan Guard Malware Blocker",
+  "description": "An AI-powered security dashboard for real-time file scanning and browser activity threat detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
